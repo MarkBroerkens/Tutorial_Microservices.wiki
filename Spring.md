@@ -1,5 +1,9 @@
 # Spring Boot
 
+[Get Started](#get-started-eclipse)
+[Basics](#basics)
+[Blog Project](#blog-project)
+
 ## Get Started (Eclipse)
 
 Ein neues Projekt über die IDE Eclipse einrichten. Unter der Haube wird der [Spring Boot Initializr](https://spring.io/guides/gs/spring-boot/#scratch) verwendet.
@@ -10,7 +14,8 @@ Ein neues Projekt über die IDE Eclipse einrichten. Unter der Haube wird der [Sp
 * Maven
 * Eclipse
 
-    > **Empfehlung: ** Download Eclipse for Java EE Web Developer unter https://www.eclipse.org/downloads/packages/ <br/>
+    > **Empfehlung:** Download Eclipse for Java EE Web Developer unter https://www.eclipse.org/downloads/packages/ <br/>
+    >  <br/>
     > Direktlink https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2019-12/R/eclipse-jee-2019-12-R-win32-x86_64.zip
 
 ### Projekt anlegen
@@ -69,3 +74,27 @@ Das Projekt wird nun mit Hilfe der Initializr-API eingerichtet und kann nun in d
 </details>
 
 ***
+
+## Basics
+Erste Schritte, um eine Spring Boot Application zu starten.
+Zunächst legen wir uns in unserer Beispiel-Application _*Blog*_ ein neues Package _welcome_ an, welches die Aufgabe hat, alle Elemente zu bündeln, die mit der Landing-Page in Verbindung stehen.
+
+**package-info.java**
+```java
+/**
+ * Provides all elements that are necassary for support of welcome landing page.
+ */
+package de.tutorialmicroservices.blog.welcome;
+```
+
+> **Grundlagen der Package-Struktur:** <br/>
+> Grundsätzlich gibt es zwei Varianten, wie man Java-Code sinnvoll organisieren kann. Zum Einen könnte eine _technisch_ 
+> orientierte Strukturierung verwendet werden, um ähnliche geschichtete Funktionalität zusammenzufassen. Bei Verwendung des klassischen MVC-(oder MVVM-)Pattern könnte man also alle Models in einem Package zusammenfassen, alle Views in einem weiteren und die Controller in einem anderen. <br/>
+> <br/>
+> Alternativ kann der Code _fachlich strukturiert_ werden (Domain-Driven-Design). In diesem Fall werden fachliche Ketten innerhalb eines Packages gebündelt. So landen beispielsweise die Models, Views und Controller zum Anzeigen der Startseite in einem gemeinsamen Package. Insbesondere im Kontext von Microservices empfiehlt sich dieses vorgehen, da alle Elemente, die zur Erfüllung einer spezifischen Aufgabe erforderlich sind, beisammen liegen. Eine fachliche Strukturierung ist essentiell, um einen hohen Grad an Wiederverwendbarkeit zu erreichen.
+> Außerdem sind die technische Ausrichtung einer Klasse oftmals durch konventionelle Namensgebung zu erkennen (Welcome**Controller**). Eine zusätzliche Markierung über die Packagenames ist daher wenig Nutzbringend.
+
+
+### Was macht Spring Boot?
+
+## Blog Project
