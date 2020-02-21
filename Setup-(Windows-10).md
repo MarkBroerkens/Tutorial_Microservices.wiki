@@ -1,3 +1,7 @@
+Im Folgenden findet ihr Anleitungen zum Einrichten einer Entwicklungsumgebung unter Windows 10. <br/>
+Für die Konsolenbefehle ist die [git Bash](#git) zu empfehlen. Alle Anleitungen wurden in dieser durchgeführt.
+
+
 ## Get Started
 
 <details>
