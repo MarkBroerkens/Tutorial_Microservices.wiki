@@ -16,33 +16,33 @@ Ein neues Projekt über die IDE Eclipse einrichten.
 ### Projekt anlegen
 * Unter Help > Eclipse Marketplace... **Spring Tools 4**-Plugin installieren. (Ein Neustart der IDE kann erforderlich sein.)
 
-![Plugin für Angular CLI](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/angular-plugin.png)
+  ![Plugin für Angular CLI](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/angular-plugin.png)
 
 * File > New > New Project öffnen
 
-![Project Setup für Angular Frontend](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/newProject_angular.png)
+  ![Project Setup für Angular Frontend](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/newProject_angular.png)
 
 * Projekt konfigurieren 
 
-![Einstellungen für Angular Frontend Projekt](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/newProject_angular_setup.png)
+  ![Einstellungen für Angular Frontend Projekt](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/newProject_angular_setup.png)
 
 * Finish klicken
 
 * Einige Zeit warten, bis der Node Package Manager alles installiert hat.
 
-![Running npm install](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/newProject_angular_setup-running.png)
+  ![Running npm install](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/newProject_angular_setup-running.png)
 
 * Im Rahmen des Installationsverfahrens werden unter dem Frontend-Projekt weitere Ordner angelegt (e2e, src) und die default node-modules gefüllt.
 
-![Generiertes Projekt für Angular Frontend](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/newProject_angular_setup-finished.png)
+  ![Generiertes Projekt für Angular Frontend](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/newProject_angular_setup-finished.png)
 
 * Starten der Web-Application erfolgt über Rechtsklick auf das Projekt > **Run as** > Angular Web Application.
 
-![Starten der Angular-Web-Application](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/run_angular-web-application.png)
+  ![Starten der Angular-Web-Application](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/run_angular-web-application.png)
 
 * Solange der Frontend-Server nun läuft können wir unsere Seite unter http://localhost:4200 erreichen. Ohne weitere Änderungen sehen wir die Webseite, wie unter `app.component.html` vordefiniert.
 
-![Starten der Angular-Web-Application](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/default_localhost.png)
+  ![Starten der Angular-Web-Application](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/default_localhost.png)
 
 ## Blog Project verknüpfen
 
@@ -50,13 +50,13 @@ Im folgenden wollen wir das aufgesetzte Frontend-Projekt nutzen, um die Visualis
 
 * Passen wir `app.component.html` an, um unser gewünschtes Grundgerüst zu erhalten. Änderungen können live verfolgt werden, solange unser Frontend-Server-Prozess läuft. Das kann in Eclipse direkt passieren:
 
-![Live-Edit von HTML in Eclipse](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/angular-live-edit.png)
+  ![Live-Edit von HTML in Eclipse](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/angular-live-edit.png)
 
     > Parallel oder alternativ können die Änderungen auch im geöffneten Browser deines Vertrauens nachverfolgt, bzw. auf diversen Browser-Instanzen getestet werden.
 
 * Wir entfernen nun alles, außer den `style` Bereich, sowie die beiden `div`-Container _toolbar_ und _content_. Innerhalb des Contents lassen wir nur den ersten inneren `div`-Container "Highlight Card" übrig.
 
-![Grundgerüst mit Toolbar](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/angular-edit-raw.png)
+  ![Grundgerüst mit Toolbar](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/angular-edit-raw.png)
 
 In unserer Toolbar wollen wir nun den Willkommenstext aus unserem Backend anzeigen lassen.
 
@@ -123,7 +123,9 @@ In unserer Toolbar wollen wir nun den Willkommenstext aus unserem Backend anzeig
   ![Willkommen aus dem Backend](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/angular-edit-blog-welcome.png)
 
    > Enable Cross Origin Requests (CORS) <br/>
-  > ![CORS-Fehler](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/cors-error.png) <br/>
-  > Dazu muss im Backend unserer _index_-Methode die Annotation `@CrossOrigin(origins = "http://localhost:4200")` inklusive <br/> 
-  > ihrer import-Funktion `import org.springframework.web.bind.annotation.CrossOrigin;` hinzugefügt und der Backend-Server <br/> 
-  > neu gestartet werden. <br/>
+   > <br/>
+   >  ![CORS-Fehler](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Angular/cors-error.png) <br/>
+   ><br/>
+   > Dazu muss im Backend unserer _index_-Methode die Annotation `@CrossOrigin(origins = "http://localhost:4200")` inklusive <br/> 
+   > ihrer import-Funktion `import org.springframework.web.bind.annotation.CrossOrigin;` hinzugefügt und der Backend-Server <br/> 
+   > neu gestartet werden. <br/>
