@@ -193,7 +193,7 @@ Das Spring Plugin, welches wir installiert haben, liefert uns auch ein nützlich
 Dieses aktivieren wir über Window > Show View > Other. <br/>
 Innerhalb des Auswahlfensters ganz hinunter scrollen zum Knoten "Other". Durch ausklappen des Knotens zeigt sich der View Boot Dashboard, welchen wir auswählen.
 
-![Boot Dashboard](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Spring/Basics/Basics_Boot Dashboard.png)
+![Boot Dashboard](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Spring/Basics/Basics_Boot-Dashboard.png)
 
 Da wir den Server per Kommandozeile gestartet haben, sollte in dem Boot Dashboard ein grüner Pfeil vor Blog angezeigt sein und dahinter der Default-Port [8080] stehen. Das Dashboard bietet uns fortan einen komfortablen Weg, um unsere Spring-Application zu steuern. <br/>
 Solange der Server läuft, können wir unsere Web-Application aufrufen:
