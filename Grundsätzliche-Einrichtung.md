@@ -1,0 +1,1 @@
+In den weiteren Bereichen stehen Anleitungen zur Verfügung, um die einzelnen Komponenten initial einzurichten und die grundsätzliche Funktionsweise zu verstehen.
