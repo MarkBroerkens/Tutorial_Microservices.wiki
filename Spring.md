@@ -65,7 +65,7 @@ Das Projekt wird nun mit Hilfe der Initializr-API eingerichtet und kann nun in d
 
 2. Eclipse bietet je nach Fehler oder Warnung gängige Behebungsmöglichkeiten. In diesem Fall reicht ein Klick auf **Finish* um die Projekt-Einstellungen editieren zu können.
 
-![Quick Fix Auswahl](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Spring/Setup/newSpringStarterProject_opened_jre-warning_QuickFix2.png)
+![Quick Fix Auswahl](https://github.com/MarkBroerkens/Tutorial_Microservices/blob/master/Resources/Spring/Setup/newSpringStarterProject_opened_jre-warning_QuickFix_2.png)
 
 3. Üblicherweise dürfte die Warnung angezeigt werden, weil kein eindeutig kompatibles JRE gefunden wurde.
 
